@@ -1,4 +1,4 @@
-## 📙 Doit Project - 주요 기능 소개
+## 📙 Doit Project - 주요기능 소개
 
 ### 1. 검색
 
